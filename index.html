@@ -1,0 +1,196 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Overwatch Ultimate Guide</title>
+
+<style>
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    background: linear-gradient(135deg, #0f2027, #203a43, #2c5364);
+    color: white;
+}
+
+header {
+    background: #ff9c00;
+    padding: 20px;
+    text-align: center;
+    font-size: 2em;
+    font-weight: bold;
+}
+
+nav {
+    background: #111;
+    padding: 10px;
+    text-align: center;
+}
+
+nav a {
+    color: #ff9c00;
+    margin: 0 15px;
+    text-decoration: none;
+    font-weight: bold;
+}
+
+nav a:hover {
+    color: white;
+}
+
+section {
+    padding: 40px 20px;
+}
+
+h2 {
+    text-align: center;
+}
+
+.card {
+    background: rgba(0,0,0,0.6);
+    padding: 25px;
+    margin: 20px auto;
+    width: 85%;
+    border-radius: 15px;
+    box-shadow: 0 0 15px #ff9c00;
+}
+
+button {
+    background: #ff9c00;
+    border: none;
+    padding: 10px 20px;
+    font-size: 16px;
+    cursor: pointer;
+    border-radius: 5px;
+    margin-top: 15px;
+}
+
+button:hover {
+    background: #ffcc00;
+}
+
+footer {
+    background: #111;
+    padding: 20px;
+    text-align: center;
+}
+</style>
+</head>
+
+<body>
+
+<header>
+Overwatch Ultimate Guide 💥
+</header>
+
+<nav>
+<a href="#tank">Tank</a>
+<a href="#dps">DPS</a>
+<a href="#support">Soutien</a>
+</nav>
+
+<!-- TIPS EN HAUT -->
+<section id="tips">
+<h2>🎲 Tips Aléatoires</h2>
+<div class="card" id="tipBox">
+Clique pour obtenir un conseil !<br>
+<button onclick="newTip()">Voir un Tip</button>
+</div>
+</section>
+
+<!-- TANK -->
+<section id="tank">
+<h2>🛡 Tanks</h2>
+<div class="card">
+D.Va – Tank mobile défensif.<br><br>
+Doomfist – Tank basé sur la mobilité.<br><br>
+Junker Queen – Tank agressif.<br><br>
+Mauga – Tank offensif lourd.<br><br>
+Orisa – Tank contrôle de zone.<br><br>
+Ramattra – Tank polyvalent.<br><br>
+Reinhardt – Tank bouclier frontal.<br><br>
+Roadhog – Tank auto-soin avec crochet.<br><br>
+Sigma – Tank à distance stratégique.<br><br>
+Winston – Tank plongeur.<br><br>
+Wrecking Ball – Tank ultra mobile.<br><br>
+Zarya – Tank avec bulles protectrices.<br><br>
+Danger – Tank explosif puissant.<br><br>
+Domina – Tank stratégique dominant.
+</div>
+</section>
+
+<!-- DPS -->
+<section id="dps">
+<h2>⚔ DPS</h2>
+<div class="card">
+Ashe – Tireuse explosive.<br><br>
+Bastion – Mode tourelle destructeur.<br><br>
+Cassidy – Revolver précis.<br><br>
+Echo – DPS volant adaptable.<br><br>
+Genji – Ninja rapide.<br><br>
+Hanzo – Archer stratégique.<br><br>
+Junkrat – Expert explosifs.<br><br>
+Mei – Contrôle glace.<br><br>
+Pharah – Attaque aérienne.<br><br>
+Reaper – Combat rapproché.<br><br>
+Sojourn – Railgun précis.<br><br>
+Soldier 76 – DPS équilibré.<br><br>
+Sombra – Piratage furtif.<br><br>
+Symmetra – Contrôle zone.<br><br>
+Torbjörn – Tourelle automatique.<br><br>
+Tracer – Ultra mobile.<br><br>
+Venture – DPS agressif.<br><br>
+Widowmaker – Sniper longue distance.<br><br>
+Anran – DPS stratégique.<br><br>
+Emre – DPS tactique.<br><br>
+Freja – DPS rapide et précis.<br><br>
+Vendetta – DPS offensif agressif.
+</div>
+</section>
+
+<!-- SUPPORT -->
+<section id="support">
+<h2>💉 Soutiens</h2>
+<div class="card">
+Ana – Soins à distance.<br><br>
+Baptiste – Soins et immortalité.<br><br>
+Brigitte – Soutien défensif.<br><br>
+Illari – Soins solaires.<br><br>
+Juno – Soutien mobile.<br><br>
+Kiriko – Téléportation protectrice.<br><br>
+Lifeweaver – Repositionnement stratégique.<br><br>
+Lucio – Boost vitesse.<br><br>
+Mercy – Soins et résurrection.<br><br>
+Moira – Drain et soins rapides.<br><br>
+Zenyatta – Orbes de discorde.<br><br>
+Mizuki – Soutien rapide.<br><br>
+Wuyang – Soutien stratégique.<br><br>
+Jetpack Cat – Soutien aérien mobile.
+</div>
+</section>
+
+<footer>
+Site créé par obscuritylight | Projet fan Overwatch
+</footer>
+
+<script>
+const tips = [
+"Reste groupé avec ton équipe.",
+"Protège toujours tes supports.",
+"N’utilise pas ton ultimate seul.",
+"Prends la hauteur quand tu joues DPS.",
+"Regarde la composition ennemie et adapte ton héros.",
+"Les Tanks doivent créer de l’espace.",
+"Les Supports doivent rester en sécurité.",
+"Ne poursuis pas un ennemi trop loin seul."
+];
+
+function newTip() {
+    const randomIndex = Math.floor(Math.random() * tips.length);
+    document.getElementById("tipBox").innerHTML =
+    tips[randomIndex] + "<br><button onclick='newTip()'>Voir un autre Tip</button>";
+}
+</script>
+
+</body>
+</html>
